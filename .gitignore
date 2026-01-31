@@ -1,0 +1,7 @@
+
+# Keep paid downloads out of git
+
+private_downloads/*.wav
+private_downloads/*.m4a
+private_downloads/*.flac
+private_downloads/*.aiff
